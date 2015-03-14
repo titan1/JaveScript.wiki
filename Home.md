@@ -1,4 +1,3 @@
-Welcome to the JaveScript wiki!
 
 <!DOCTYPE html>
 <html>
